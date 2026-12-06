@@ -44,7 +44,7 @@ services:
   # listing, no bucket creation or deletion, no other bucket. CORS answers only the application
   # origins, which browsers use for presigned PUT and GET (deployment-architecture.md).
   object-storage:
-    image: chrislusf/seaweedfs:4.47@sha256:ce9e796f1fe6f06968f4c04bdaf8f678dad9c8acdfef3d244133d71bfa6bf882
+    image: chrislusf/seaweedfs:4.56@sha256:01e431db4f26c46be5c9a038e52931e7a067066b4d1fa3cbf08f720481f8466d
     command:
       - server
       - -dir=/data
