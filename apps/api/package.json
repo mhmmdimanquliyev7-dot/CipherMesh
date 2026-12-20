@@ -29,7 +29,7 @@
     "@types/node": "catalog:",
     "@types/pg": "8.23.1",
     "esbuild": "0.28.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "catalog:"
   }
 }
